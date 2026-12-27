@@ -78,8 +78,8 @@ FocusScope {
         Item { Layout.fillHeight: true }
         Row {
             spacing: 8
-            Button { focus: true; icon: "external"; text: "Repositorio"; onClicked: { Qt.openUrlExternally("https://github.com/Vryxil/vryxil-dots"); Ui.hide(); } }
-            Button { icon: "text"; text: "Documentación"; onClicked: { Qt.openUrlExternally("https://github.com/Vryxil/vryxil-dots/tree/main/docs"); Ui.hide(); } }
+            Button { focus: true; icon: "external"; text: "Repositorio"; onClicked: { Qt.openUrlExternally("https://github.com/Vryxil/Plisse"); Ui.hide(); } }
+            Button { icon: "text"; text: "Documentación"; onClicked: { Qt.openUrlExternally("https://github.com/Vryxil/Plisse/tree/main/docs"); Ui.hide(); } }
         }
     }
 }

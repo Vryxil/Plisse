@@ -44,19 +44,19 @@ Nine sections in an accordion: display, connectivity, sound, wallpapers, appeara
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Vryxil/vryxil-dots/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Vryxil/Plisse/main/install.sh | bash
 ```
 
 The installer first shows **everything** it is going to do and waits for your answer (`s` or `y` to accept, `n` to decline). To see the plan without installing anything:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Vryxil/vryxil-dots/main/install.sh | bash -s -- --dry-run
+curl -fsSL https://raw.githubusercontent.com/Vryxil/Plisse/main/install.sh | bash -s -- --dry-run
 ```
 
 If you would rather read the code first:
 
 ```bash
-git clone https://github.com/Vryxil/vryxil-dots.git ~/plisse && ~/plisse/install.sh
+git clone https://github.com/Vryxil/Plisse.git ~/plisse && ~/plisse/install.sh
 ```
 
 It needs Arch Linux (or a derivative) and Hyprland 0.55 or later; if Hyprland is missing, it installs it. All packages come from the official repositories. If you have `paru` or `yay`, it uses them.

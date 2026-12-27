@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Instalador de Plissé. Desde una copia del repositorio: ./install.sh
 # O directamente:
-#   curl -fsSL https://raw.githubusercontent.com/Vryxil/vryxil-dots/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Vryxil/Plisse/main/install.sh | bash
 # Copyright (C) 2026 Vryxil. Licencia GPL-3.0; véase LICENSE.
 # Este archivo solo prepara el terreno; el trabajo lo hace installer/plisse_setup.
 set -euo pipefail
@@ -10,7 +10,7 @@ set -euo pipefail
 # entrada estándar, que más abajo se cambia por el teclado. De paso, una descarga a medias no ejecuta nada.
 {
 
-REPO="${PLISSE_REPO:-https://github.com/Vryxil/vryxil-dots.git}"
+REPO="${PLISSE_REPO:-https://github.com/Vryxil/Plisse.git}"
 say()  { printf '\n  %s\n' "$*"; }
 stop() { printf '\n  \033[31m%s\033[0m\n\n' "$*" >&2; exit 1; }
 

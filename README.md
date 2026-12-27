@@ -42,19 +42,19 @@ Nueve secciones en un acordeón: pantalla, conectividad, sonido, fondos, aparien
 ## Instalar
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Vryxil/vryxil-dots/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Vryxil/Plisse/main/install.sh | bash
 ```
 
 El instalador enseña primero **todo** lo que va a hacer y espera tu respuesta. Para ver el plan sin instalar nada:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Vryxil/vryxil-dots/main/install.sh | bash -s -- --dry-run
+curl -fsSL https://raw.githubusercontent.com/Vryxil/Plisse/main/install.sh | bash -s -- --dry-run
 ```
 
 Si prefieres leer el código antes:
 
 ```bash
-git clone https://github.com/Vryxil/vryxil-dots.git ~/plisse && ~/plisse/install.sh
+git clone https://github.com/Vryxil/Plisse.git ~/plisse && ~/plisse/install.sh
 ```
 
 Necesita Arch Linux (o derivada) y Hyprland 0.55 o posterior; si Hyprland no está, lo instala. Todos los paquetes salen de los repositorios oficiales. Si tienes `paru` o `yay`, los usa.
